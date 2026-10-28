@@ -1,0 +1,28 @@
+{
+  "checked_date": "2026-10-22",
+  "sources": [
+    {
+      "title": "Official OGB ogbn-arxiv documentation",
+      "url": "https://ogb.stanford.edu/docs/nodeprop/#ogbn-arxiv",
+      "verified_source": "https://github.com/snap-stanford/ogb-web/blob/f4c21f16796589fdf18dee00b206e01915cfa564/_docs/datasets/nodeprop.md",
+      "access": "Official Git repository cloned over HTTPS; website browsing unavailable",
+      "facts_checked": ["169343 nodes", "1166243 directed edges", "128-dimensional averaged skip-gram word embeddings", "40 primary CS categories", "Time split: <=2017 / 2018 / >=2019", "Dataset licence ODC-BY"],
+      "claim_type": "Provider-reported dataset facts, not newly measured outcomes"
+    },
+    {
+      "title": "Official OGB loader metadata",
+      "verified_source": "https://github.com/snap-stanford/ogb/blob/61e9784ca76edeaa6e259ba0f836099608ff0586/ogb/nodeproppred/master.csv",
+      "facts_checked": ["ogbn-arxiv version 1", "Official provider URL http://snap.stanford.edu/ogb/data/nodeproppred/arxiv.zip", "time split", "node_year additional attribute", "40 classes", "acc metric"],
+      "license_scope": "OGB software MIT; not a substitute for the data licence"
+    },
+    {
+      "title": "Semi-Supervised Classification with Graph Convolutional Networks",
+      "authors": "Thomas N. Kipf and Max Welling",
+      "url": "https://arxiv.org/abs/1609.02907",
+      "status": "Established method reference; paper webpage could not be retrieved during this run",
+      "claim_scope": "No paper-reported numerical results used; our implementation is checked against an independent small-graph numerical oracle"
+    }
+  ],
+  "newly_executed_real_data_results": false,
+  "redistribution": "No original dataset, per-node predictions or detailed audit data selected for public upload. Aggregate outputs may be selected after successful execution and licence/provenance review."
+}

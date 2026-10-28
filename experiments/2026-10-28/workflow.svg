@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="450pt" viewBox="0 0 720 450" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-28T17:09:17.537639</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 450
+L 720 450
+L 720 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 38.52 183.3912
+L 230.04 183.3912
+Q 235.512 183.3912 235.512 178.0344
+L 235.512 94.3344
+Q 235.512 88.9776 230.04 88.9776
+L 38.52 88.9776
+Q 33.048 88.9776 33.048 94.3344
+L 33.048 178.0344
+Q 33.048 183.3912 38.52 183.3912
+z
+" clip-path="url(#p03bd508a2e)" style="fill: #edf5f6; stroke: #d5e1e8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 264.24 183.3912
+L 455.76 183.3912
+Q 461.232 183.3912 461.232 178.0344
+L 461.232 94.3344
+Q 461.232 88.9776 455.76 88.9776
+L 264.24 88.9776
+Q 258.768 88.9776 258.768 94.3344
+L 258.768 178.0344
+Q 258.768 183.3912 264.24 183.3912
+z
+" clip-path="url(#p03bd508a2e)" style="fill: #edf5f6; stroke: #d5e1e8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 489.96 183.3912
+L 681.48 183.3912
+Q 686.952 183.3912 686.952 178.0344
+L 686.952 94.3344
+Q 686.952 88.9776 681.48 88.9776
+L 489.96 88.9776
+Q 484.488 88.9776 484.488 94.3344
+L 484.488 178.0344
+Q 484.488 183.3912 489.96 183.3912
+z
+" clip-path="url(#p03bd508a2e)" style="fill: #edf5f6; stroke: #d5e1e8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 38.52 324.0072
+L 329.22 324.0072
+Q 334.692 324.0072 334.692 318.6504
+L 334.692 228.2544
+Q 334.692 222.8976 329.22 222.8976
+L 38.52 222.8976
+Q 33.048 222.8976 33.048 228.2544
+L 33.048 318.6504
+Q 33.048 324.0072 38.52 324.0072
+z
+" clip-path="url(#p03bd508a2e)" style="fill: #edf5f6; stroke: #d5e1e8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 370.26 324.0072
+L 681.48 324.0072
+Q 686.952 324.0072 686.952 318.6504
+L 686.952 228.2544
+Q 686.952 222.8976 681.48 222.8976
+L 370.26 222.8976
+Q 364.788 222.8976 364.788 228.2544
+L 364.788 318.6504
+Q 364.788 324.0072 370.26 324.0072
+z
+" clip-path="url(#p03bd508a2e)" style="fill: #edf5f6; stroke: #d5e1e8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #183047" x="38.52" y="40.0968" transform="rotate(-0 38.52 40.0968)">A controlled missing-edge test</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #183047" x="38.52" y="67.5504" transform="rotate(-0 38.52 67.5504)">30,000-node capped ogbn-arxiv task · transductive visibility</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #183047" x="46.728" y="113.0832" transform="rotate(-0 46.728 113.0832)">Freeze the task</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11.3px; font-family: 'DejaVu Sans'; fill: #183047" transform="translate(46.728 140.418234)">Real citations + 128 features</text>
+    <text style="font-size: 11.3px; font-family: 'DejaVu Sans'; fill: #183047" transform="translate(46.728 156.076945)">Train 10,072 · Valid 7,059</text>
+    <text style="font-size: 11.3px; font-family: 'DejaVu Sans'; fill: #183047" transform="translate(46.728 171.735655)">Test 12,869 · 40 classes</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #183047" x="272.448" y="113.0832" transform="rotate(-0 272.448 113.0832)">Fit clean models</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11.3px; font-family: 'DejaVu Sans'; fill: #183047" transform="translate(272.448 140.418234)">MLP and GCN: 128 → 64 → 40</text>
+    <text style="font-size: 11.3px; font-family: 'DejaVu Sans'; fill: #183047" transform="translate(272.448 156.076945)">3 seeds · same initial layers</text>
+    <text style="font-size: 11.3px; font-family: 'DejaVu Sans'; fill: #183047" transform="translate(272.448 171.735655)">Validation selects checkpoints</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #183047" x="498.168" y="113.0832" transform="rotate(-0 498.168 113.0832)">Reload and freeze</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11.3px; font-family: 'DejaVu Sans'; fill: #183047" transform="translate(498.168 140.418234)">Replay saved model logits</text>
+    <text style="font-size: 11.3px; font-family: 'DejaVu Sans'; fill: #183047" transform="translate(498.168 156.076945)">No fitting on corrupted graphs</text>
+    <text style="font-size: 11.3px; font-family: 'DejaVu Sans'; fill: #183047" transform="translate(498.168 171.735655)">No test-driven model choice</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #183047" x="46.728" y="247.0032" transform="rotate(-0 46.728 247.0032)">Corrupt the graph at inference</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 11.3px; font-family: 'DejaVu Sans'; fill: #183047" transform="translate(46.728 274.338234)">Keep 100%, 75%, 50%, 25%, 0%</text>
+    <text style="font-size: 11.3px; font-family: 'DejaVu Sans'; fill: #183047" transform="translate(46.728 289.996945)">3 nested random masks · same node IDs</text>
+    <text style="font-size: 11.3px; font-family: 'DejaVu Sans'; fill: #183047" transform="translate(46.728 305.655655)">Self-loops retained; normalization recomputed</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #183047" x="378.468" y="247.0032" transform="rotate(-0 378.468 247.0032)">Score fixed evaluation nodes</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 11.3px; font-family: 'DejaVu Sans'; fill: #183047" transform="translate(378.468 274.338234)">GCN changes with its input graph; MLP stays fixed</text>
+    <text style="font-size: 11.3px; font-family: 'DejaVu Sans'; fill: #183047" transform="translate(378.468 289.996945)">Accuracy + macro-F1 over 40 classes</text>
+    <text style="font-size: 11.3px; font-family: 'DejaVu Sans'; fill: #183047" transform="translate(378.468 305.655655)">Error slices use ORIGINAL graph degree</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 235.457644 135.8496
+Q 244.743982 135.8496 251.794252 135.8496
+" style="fill: none; stroke: #087f86; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 246.594252 133.2496
+L 251.794252 135.8496
+L 246.594252 138.4496
+" style="fill: none; stroke: #087f86; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 461.177644 135.8496
+Q 470.463982 135.8496 477.514252 135.8496
+" style="fill: none; stroke: #087f86; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 472.314252 133.2496
+L 477.514252 135.8496
+L 472.314252 138.4496
+" style="fill: none; stroke: #087f86; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 580.305383 186.89743
+Q 383.941009 202.47472 189.8057 217.875182
+" style="fill: none; stroke: #087f86; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 195.195023 220.055823
+L 189.8057 217.875182
+L 194.783807 214.872108
+" style="fill: none; stroke: #087f86; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 340.109644 272.448
+Q 349.395982 272.448 356.446252 272.448
+" style="fill: none; stroke: #087f86; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 351.246252 269.848
+L 356.446252 272.448
+L 351.246252 275.048
+" style="fill: none; stroke: #087f86; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #183047" x="38.52" y="372.888" transform="rotate(-0 38.52 372.888)">384,419 original undirected citation pairs · 10,856 parameters per model</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 11.7px; font-family: 'DejaVu Sans'; fill: #183047" transform="translate(38.52 389.918559)">Schematic workflow. Later-node features/edges are visible; only training labels enter fitting.</text>
+    <text style="font-size: 11.7px; font-family: 'DejaVu Sans'; fill: #183047" transform="translate(38.52 403.02)">Modified sampled task, not a full OGB benchmark or historical deployment simulation.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p03bd508a2e">
+   <rect x="18" y="18" width="684" height="418.5"/>
+  </clipPath>
+ </defs>
+</svg>

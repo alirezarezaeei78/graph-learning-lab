@@ -1,0 +1,13 @@
+Starting MLP, seed=13
+{"seed": 13, "best_epoch": 95, "epochs_run": 120, "stop_reason": "validation_patience", "wall_seconds": 4.1330853999825194, "best_valid_accuracy": 0.6730415225028992, "parameters": 10856, "model": "MLP", "reload_max_abs_error": 0.0}
+Starting GCN, seed=13
+{"seed": 13, "best_epoch": 84, "epochs_run": 109, "stop_reason": "validation_patience", "wall_seconds": 67.97979000001214, "best_valid_accuracy": 0.759597659111023, "parameters": 10856, "model": "GCN", "reload_max_abs_error": 0.0}
+Starting MLP, seed=29
+{"seed": 29, "best_epoch": 83, "epochs_run": 108, "stop_reason": "validation_patience", "wall_seconds": 3.7894915000069886, "best_valid_accuracy": 0.675449788570404, "parameters": 10856, "model": "MLP", "reload_max_abs_error": 0.0}
+Starting GCN, seed=29
+{"seed": 29, "best_epoch": 77, "epochs_run": 102, "stop_reason": "validation_patience", "wall_seconds": 63.302024099975824, "best_valid_accuracy": 0.7577560544013977, "parameters": 10856, "model": "GCN", "reload_max_abs_error": 0.0}
+Starting MLP, seed=47
+{"seed": 47, "best_epoch": 78, "epochs_run": 103, "stop_reason": "validation_patience", "wall_seconds": 4.417216600035317, "best_valid_accuracy": 0.6699249148368835, "parameters": 10856, "model": "MLP", "reload_max_abs_error": 0.0}
+Starting GCN, seed=47
+{"seed": 47, "best_epoch": 104, "epochs_run": 129, "stop_reason": "validation_patience", "wall_seconds": 80.51921440009028, "best_valid_accuracy": 0.7608726620674133, "parameters": 10856, "model": "GCN", "reload_max_abs_error": 0.0}
+{"status": "completed", "nodes": 30000, "fits": 6}

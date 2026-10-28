@@ -1,0 +1,76 @@
+{
+  "nodes": 30000,
+  "splits": {
+    "train": 10072,
+    "valid": 7059,
+    "test": 12869
+  },
+  "citation_pairs": 384419,
+  "training_labels_classes_present": 38,
+  "test_classes_present": 38,
+  "majority_test_accuracy": 0.5134820110342684,
+  "means": [
+    {
+      "model": "GCN",
+      "keep_fraction": 0.0,
+      "accuracy": 0.5130416763799311,
+      "macro_f1_40": 0.16210332286100537
+    },
+    {
+      "model": "GCN",
+      "keep_fraction": 0.25,
+      "accuracy": 0.6887870075374932,
+      "macro_f1_40": 0.24887824753160015
+    },
+    {
+      "model": "GCN",
+      "keep_fraction": 0.5,
+      "accuracy": 0.7167353070686663,
+      "macro_f1_40": 0.280325029937084
+    },
+    {
+      "model": "GCN",
+      "keep_fraction": 0.75,
+      "accuracy": 0.7250066913599434,
+      "macro_f1_40": 0.2868329015433706
+    },
+    {
+      "model": "GCN",
+      "keep_fraction": 1.0,
+      "accuracy": 0.7290128733131298,
+      "macro_f1_40": 0.30112464309706
+    },
+    {
+      "model": "MLP",
+      "keep_fraction": 0.0,
+      "accuracy": 0.6322687595513767,
+      "macro_f1_40": 0.1532586424047252
+    },
+    {
+      "model": "MLP",
+      "keep_fraction": 0.25,
+      "accuracy": 0.6322687595513767,
+      "macro_f1_40": 0.1532586424047252
+    },
+    {
+      "model": "MLP",
+      "keep_fraction": 0.5,
+      "accuracy": 0.6322687595513767,
+      "macro_f1_40": 0.1532586424047252
+    },
+    {
+      "model": "MLP",
+      "keep_fraction": 0.75,
+      "accuracy": 0.6322687595513767,
+      "macro_f1_40": 0.1532586424047252
+    },
+    {
+      "model": "MLP",
+      "keep_fraction": 1.0,
+      "accuracy": 0.6322687595513767,
+      "macro_f1_40": 0.1532586424047252
+    }
+  ],
+  "all_6_checkpoint_replays_exact": true,
+  "fit_seconds_total": 224.14082200010307
+}

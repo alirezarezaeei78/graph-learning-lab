@@ -1,0 +1,19 @@
+{
+  "at": "2026-10-28T17:11:49.760061+03:30",
+  "local_tests_passed": 13,
+  "all_6_checkpoint_replays_exact": true,
+  "real_run_metric_confusion_oracle": true,
+  "frozen_protocol_hash_matches_both_runs": true,
+  "all_15_graph_scenarios_present": true,
+  "all_90_overall_test_records_same_nodes": true,
+  "all_45_gcn_prediction_archives_saved_locally": true,
+  "mlp_invariance_all_levels": true,
+  "nested_actual_retained_counts": true,
+  "actual_csv_json_export_parity": true,
+  "all_fits_validation_stopped": true,
+  "fits_total_seconds": 224.14082200010307,
+  "public_release_excludes_provider_records_checkpoints_pernode_artifacts": true,
+  "visuals_local_first_review": "3figures reviewed; workflow title and curve-footer spacing corrected, final workflow/curve re-inspected",
+  "native_preview_status": "pending",
+  "github_status": "pending"
+}

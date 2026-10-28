@@ -1,0 +1,32 @@
+{
+  "checked_at": "2026-10-28T17:05:25.789143+03:30",
+  "data": {
+    "title": "Open Graph Benchmark ogbn-arxiv, version1",
+    "url": "https://ogb.stanford.edu/docs/nodeprop/#ogbn-arxiv",
+    "provider_archive": "https://snap.stanford.edu/ogb/data/nodeproppred/arxiv.zip",
+    "archive_bytes": 83058288,
+    "sha256": "49f85c801589ecdcc52cfaca99693aaea7b8af16a9ac3f41dd85a5f3193fe276",
+    "license": "ODC-BY (dataset documentation); fetched locally, no dataset or per-node artifacts redistributed",
+    "attribution": "Open Graph Benchmark creators; Microsoft Academic Graph (Wang et al.,2020); supplied averaged skip-gram word embeddings (Mikolov et al.,2013)",
+    "checked_facts": "169343nodes,1166243directed citations,128features,40classes,official time masks <=2017/2018/>=2019"
+  },
+  "method": {
+    "title": "Semi-Supervised Classification with Graph Convolutional Networks",
+    "authors": "Thomas N. Kipf and Max Welling",
+    "url": "https://arxiv.org/abs/1609.02907v4",
+    "version_date": "2017-02-22",
+    "review_status": "ICLR2017 conference paper per arXiv",
+    "use": "Established symmetric-normalized message passing; our own implementation and experiment; no paper-reported numeric results used"
+  },
+  "software": {
+    "authored_code_and_figures": "MIT; see root LICENSE",
+    "numpy": "BSD-3-Clause",
+    "scipy": "BSD-3-Clause",
+    "pandas": "BSD-3-Clause",
+    "scikit-learn": "BSD-3-Clause",
+    "pytorch": "BSD-style",
+    "matplotlib": "Matplotlib licence; no vendored source"
+  },
+  "scope": "Controlled local missing-edge stress on a capped transductive citation subgraph, not newest research or full OGB benchmark",
+  "public_artifacts": "Code, protocol, aggregate metrics, authored technical plots and compact hash/replay records only; provider inputs/checkpoints/full node logs stay local."
+}

@@ -1,0 +1,60 @@
+{
+  "date": "2026-10-22",
+  "status": "frozen_before_any_real_data_fit",
+  "question": "Does citation message passing improve classification over the same-feature MLP in a declared capped citation subgraph?",
+  "hypothesis": "Real citation neighbours may improve node classification; either direction or a mixed result is publishable.",
+  "dataset": "OGB ogbn-arxiv, version 1",
+  "expected_full_nodes": 169343,
+  "expected_full_directed_edges": 1166243,
+  "dataset_license": "ODC-BY, as stated by the official OGB dataset documentation",
+  "task": "Modified benchmark, not a full ogbn-arxiv score",
+  "node_cap": 30000,
+  "sampler_seed": 20261022,
+  "anchors": 1024,
+  "sampling": "Choose 1024 initial node IDs from numpy default_rng(20261022).permutation(N), then deterministic breadth-first expansion over sorted undirected citation neighbours until 30000 nodes. Restart disconnected components in the same permutation order. Return sorted selected IDs; induce original directed edges and restrict official time masks. No labels/features/masks enter selection.",
+  "visibility": "Transductive: all selected features and citation edges (including edges involving validation/test nodes) visible; only train labels enter gradient updates. This is not an online historical deployment simulation. Validation labels select checkpoints; test labels are scored only after all fits are selected.",
+  "split": "Official OGB time masks restricted to selected nodes: train through 2017, validation 2018, test 2019 onward. No resplitting.",
+  "graph": "Symmetrize directed citations, collapse duplicate/reciprocal edges to binary, remove input loops, add exactly one self-loop per node, use symmetric D^-1/2 A D^-1/2 normalization.",
+  "features": "128 original OGB averaged word embeddings; standardization fitted on training nodes only, std floor 1e-6. Pretrained features may have broader corpus exposure; this is a supplied-feature benchmark comparison.",
+  "models": [
+    "Training-majority reference",
+    "Two-layer feature-only MLP",
+    "Two-layer GCN"
+  ],
+  "architecture": "128 -> 64 -> 40; ReLU; dropout 0.5 after first layer; same linear layers/bias and seed-specific initialization for MLP and GCN",
+  "optimizer": "Full-batch Adam, lr=0.01, weight_decay=0.0005; no hyperparameter sweep",
+  "seeds": [
+    13,
+    29,
+    47
+  ],
+  "epochs": 200,
+  "patience": 25,
+  "selection": "Highest validation accuracy, earliest checkpoint wins ties. No test-based model/hyperparameter selection.",
+  "primary_metric": "Accuracy on the same restricted official test nodes; report every seed and mean, seed range rather than a confidence interval",
+  "secondary_metrics": "Macro-F1 over fixed 40 classes (zero_division=0), class support, test errors by induced undirected degree: 0-2, 3-10, 11+",
+  "torch_threads": 4,
+  "wall_seconds_per_fit": 1800,
+  "compute": "Existing CPU; six fits; record real wall times only as run metadata, not a latency comparison",
+  "benchmark_exposure": "First local comparison in this publication ledger; exploratory small-sample modified-task analysis, not independent external validation. Future reuse must retain this exposure.",
+  "checks": [
+    "Archive integrity and data hashes",
+    "Edge ranges, node-ID mapping, disjoint exhaustive time masks",
+    "Independent dense normalization oracle including isolated node and duplicate edges",
+    "Finite gradients",
+    "No held-out labels in optimization API or graph construction",
+    "Train-only feature standardization",
+    "Independent metric arithmetic",
+    "Checkpoint reload logits tolerance rtol=1e-6, atol=1e-6"
+  ],
+  "limits": [
+    "BFS sampling changes degree and class distributions",
+    "Induced graph drops external neighbours",
+    "Transductive visibility includes later papers/edges",
+    "Small fixed architecture and training budget do not establish the strongest GNN or MLP",
+    "Seed spread is not a statistical confidence interval",
+    "No scientific novelty or full-benchmark leaderboard claim"
+  ],
+  "result": "Unknown until successfully executed",
+  "frozen_at": "2026-10-22T17:14:55.486960+03:30"
+}
