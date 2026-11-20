@@ -1,0 +1,39 @@
+test_clean_parity_and_self_loop_ablation (test_directional_stress.DirectionChecks.test_clean_parity_and_self_loop_ablation) ... ok
+test_duplicate_reciprocal_and_isolated_nodes (test_directional_stress.DirectionChecks.test_duplicate_reciprocal_and_isolated_nodes) ... ok
+test_error_transition_accounting_and_empty_slice (test_directional_stress.DirectionChecks.test_error_transition_accounting_and_empty_slice) ... ok
+test_exact_count_random_controls_and_replay (test_directional_stress.DirectionChecks.test_exact_count_random_controls_and_replay) ... ok
+test_frozen_direction_by_hand (test_directional_stress.DirectionChecks.test_frozen_direction_by_hand) ... ok
+test_invalid_arcs_and_normalization (test_directional_stress.DirectionChecks.test_invalid_arcs_and_normalization) ... ok
+test_recomputed_degrees_differ_by_direction (test_directional_stress.DirectionChecks.test_recomputed_degrees_differ_by_direction) ... ok
+test_sparse_two_layer_prediction_matches_dense_arithmetic (test_directional_stress.DirectionChecks.test_sparse_two_layer_prediction_matches_dense_arithmetic) ... ok
+test_binary_canonical_pairs_and_nested_label_free_masks (test_edge_stress.EdgeStressContracts.test_binary_canonical_pairs_and_nested_label_free_masks) ... ok
+test_inspect_filter_export_parity_and_errors (test_edge_stress.EdgeStressContracts.test_inspect_filter_export_parity_and_errors) ... ok
+test_metric_oracle_includes_absent_classes (test_edge_stress.EdgeStressContracts.test_metric_oracle_includes_absent_classes) ... ok
+test_zero_edges_keeps_exact_identity_and_all_nodes (test_edge_stress.EdgeStressContracts.test_zero_edges_keeps_exact_identity_and_all_nodes) ... ok
+Starting MLP, seed=13
+{"seed": 13, "best_epoch": 2, "epochs_run": 2, "stop_reason": "epoch_limit", "wall_seconds": 0.012493400019593537, "best_valid_accuracy": 0.1666666716337204, "parameters": 10856, "model": "MLP", "reload_max_abs_error": 0.0}
+Starting GCN, seed=13
+{"seed": 13, "best_epoch": 1, "epochs_run": 2, "stop_reason": "epoch_limit", "wall_seconds": 0.006461000069975853, "best_valid_accuracy": 0.1666666716337204, "parameters": 10856, "model": "GCN", "reload_max_abs_error": 0.0}
+Starting MLP, seed=29
+{"seed": 29, "best_epoch": 1, "epochs_run": 2, "stop_reason": "epoch_limit", "wall_seconds": 0.005716899991966784, "best_valid_accuracy": 0.0, "parameters": 10856, "model": "MLP", "reload_max_abs_error": 0.0}
+Starting GCN, seed=29
+{"seed": 29, "best_epoch": 1, "epochs_run": 2, "stop_reason": "epoch_limit", "wall_seconds": 0.006867100019007921, "best_valid_accuracy": 0.1666666716337204, "parameters": 10856, "model": "GCN", "reload_max_abs_error": 0.0}
+Starting MLP, seed=47
+{"seed": 47, "best_epoch": 1, "epochs_run": 2, "stop_reason": "epoch_limit", "wall_seconds": 0.00554709997959435, "best_valid_accuracy": 0.0, "parameters": 10856, "model": "MLP", "reload_max_abs_error": 0.0}
+Starting GCN, seed=47
+{"seed": 47, "best_epoch": 2, "epochs_run": 2, "stop_reason": "epoch_limit", "wall_seconds": 0.0074742999859154224, "best_valid_accuracy": 0.3333333432674408, "parameters": 10856, "model": "GCN", "reload_max_abs_error": 0.0}
+{"status": "completed", "nodes": 18, "fits": 6}
+test_archive_to_saved_six_fit_report_synthetic_fixture (test_graph_lab.GraphContracts.test_archive_to_saved_six_fit_report_synthetic_fixture) ... ok
+test_both_models_fit_and_checkpoint_roundtrip (test_graph_lab.GraphContracts.test_both_models_fit_and_checkpoint_roundtrip) ... ok
+test_gradient_matches_independent_dense_operator (test_graph_lab.GraphContracts.test_gradient_matches_independent_dense_operator) ... ok
+test_hand_calculated_normalization_and_isolate (test_graph_lab.GraphContracts.test_hand_calculated_normalization_and_isolate) ... ok
+test_induced_mapping_and_time_masks (test_graph_lab.GraphContracts.test_induced_mapping_and_time_masks) ... ok
+test_metric_arithmetic_fixed_class_universe (test_graph_lab.GraphContracts.test_metric_arithmetic_fixed_class_universe) ... ok
+test_sampler_is_deterministic_label_independent_and_capped (test_graph_lab.GraphContracts.test_sampler_is_deterministic_label_independent_and_capped) ... ok
+test_standardizer_uses_only_training_nodes (test_graph_lab.GraphContracts.test_standardizer_uses_only_training_nodes) ... ok
+test_train_step_cannot_see_heldout_labels (test_graph_lab.GraphContracts.test_train_step_cannot_see_heldout_labels) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 1.190s
+
+OK

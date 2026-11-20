@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="921.6pt" height="482.4pt" viewBox="0 0 921.6 482.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 482.4
+L 921.6 482.4
+L 921.6 0
+L 0 0
+z
+" style="fill: #f5f4ee"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 43.2 100.08
+L 299.52 100.08
+Q 308.16 100.08 308.16 108.72
+L 308.16 177.84
+Q 308.16 186.48 299.52 186.48
+L 43.2 186.48
+Q 34.56 186.48 34.56 177.84
+L 34.56 108.72
+Q 34.56 100.08 43.2 100.08
+z
+" clip-path="url(#p812202b5d3)" style="fill: #dce7e7"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 332.64 100.08
+L 588.96 100.08
+Q 597.6 100.08 597.6 108.72
+L 597.6 177.84
+Q 597.6 186.48 588.96 186.48
+L 332.64 186.48
+Q 324 186.48 324 177.84
+L 324 108.72
+Q 324 100.08 332.64 100.08
+z
+" clip-path="url(#p812202b5d3)" style="fill: #dce7e7"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 622.08 100.08
+L 878.4 100.08
+Q 887.04 100.08 887.04 108.72
+L 887.04 177.84
+Q 887.04 186.48 878.4 186.48
+L 622.08 186.48
+Q 613.44 186.48 613.44 177.84
+L 613.44 108.72
+Q 613.44 100.08 622.08 100.08
+z
+" clip-path="url(#p812202b5d3)" style="fill: #dce7e7"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 43.2 269.28
+L 226.08 269.28
+Q 234.72 269.28 234.72 277.92
+L 234.72 334.8
+Q 234.72 343.44 226.08 343.44
+L 43.2 343.44
+Q 34.56 343.44 34.56 334.8
+L 34.56 277.92
+Q 34.56 269.28 43.2 269.28
+z
+" clip-path="url(#p812202b5d3)" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 260.64 269.28
+L 443.52 269.28
+Q 452.16 269.28 452.16 277.92
+L 452.16 334.8
+Q 452.16 343.44 443.52 343.44
+L 260.64 343.44
+Q 252 343.44 252 334.8
+L 252 277.92
+Q 252 269.28 260.64 269.28
+z
+" clip-path="url(#p812202b5d3)" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 478.08 269.28
+L 660.96 269.28
+Q 669.6 269.28 669.6 277.92
+L 669.6 334.8
+Q 669.6 343.44 660.96 343.44
+L 478.08 343.44
+Q 469.44 343.44 469.44 334.8
+L 469.44 277.92
+Q 469.44 269.28 478.08 269.28
+z
+" clip-path="url(#p812202b5d3)" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 695.52 269.28
+L 878.4 269.28
+Q 887.04 269.28 887.04 277.92
+L 887.04 334.8
+Q 887.04 343.44 878.4 343.44
+L 695.52 343.44
+Q 686.88 343.44 686.88 334.8
+L 686.88 277.92
+Q 686.88 269.28 695.52 269.28
+z
+" clip-path="url(#p812202b5d3)" style="fill: #ffffff"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 29px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #163241" x="34.56" y="45.075469" transform="rotate(-0 34.56 45.075469)">Same graph. Different message direction.</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #163241" x="34.56" y="76.277344" transform="rotate(-0 34.56 76.277344)">Executed local study • 30,000-node citation subgraph • six frozen GCN / MLP models</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #146b91" x="48.96" y="121.557656" transform="rotate(-0 48.96 121.557656)">TRAIN</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #163241" x="48.96" y="151.476094" transform="rotate(-0 48.96 151.476094)">10,072 nodes</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #163241" x="48.96" y="173.357813" transform="rotate(-0 48.96 173.357813)">through 2017</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #146b91" x="338.4" y="121.557656" transform="rotate(-0 338.4 121.557656)">VALIDATION</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #163241" x="338.4" y="151.476094" transform="rotate(-0 338.4 151.476094)">7,059 nodes</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #163241" x="338.4" y="173.357813" transform="rotate(-0 338.4 173.357813)">2018</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #146b91" x="627.84" y="121.557656" transform="rotate(-0 627.84 121.557656)">TEST</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #163241" x="627.84" y="151.476094" transform="rotate(-0 627.84 151.476094)">12,869 nodes</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #163241" x="627.84" y="173.357813" transform="rotate(-0 627.84 173.357813)">2019 onward</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 21px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #163241" x="34.56" y="209.636719" transform="rotate(-0 34.56 209.636719)">A matrix row receives from its column.  If u cites v:</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #146b91" x="34.56" y="239.956406" transform="rotate(-0 34.56 239.956406)">A[u,v] = 1   ⇒   v sends to u</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b45024" x="486.72" y="239.956406" transform="rotate(-0 486.72 239.956406)">A[v,u] = 1   ⇒   u sends to v</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #163241" x="44.64" y="293.757188" transform="rotate(-0 44.64 293.757188)">Clean symmetric</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #163241" x="44.64" y="322.756406" transform="rotate(-0 44.64 322.756406)">768,838 arcs</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #163241" x="262.08" y="293.757188" transform="rotate(-0 262.08 293.757188)">Cited → citing</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #163241" x="262.08" y="322.756406" transform="rotate(-0 262.08 322.756406)">385,857 arcs</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #163241" x="479.52" y="293.757188" transform="rotate(-0 479.52 293.757188)">Citing → cited</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #163241" x="479.52" y="322.756406" transform="rotate(-0 479.52 322.756406)">385,857 arcs</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #163241" x="696.96" y="293.757188" transform="rotate(-0 696.96 293.757188)">Random control</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #163241" x="696.96" y="322.756406" transform="rotate(-0 696.96 322.756406)">385,857 arcs</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 21px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #163241" x="34.56" y="379.556719" transform="rotate(-0 34.56 379.556719)">Primary: clean degrees frozen.  Secondary: receiver degrees recomputed.</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 18px; font-family: 'DejaVu Sans'; fill: #163241" transform="translate(34.56 406.797188)">Exactly one self-loop per node; same features, masks and model weights.</text>
+    <text style="font-size: 18px; font-family: 'DejaVu Sans'; fill: #163241" transform="translate(34.56 431.056406)">Actual citation arcs; matched-count random draws use seeds 101 / 202 / 303.</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #485a66" x="34.56" y="459.197813" transform="rotate(-0 34.56 459.197813)">OGB ogbn-arxiv v1 • ODC-BY • modified, exposed transductive task; not a full benchmark score.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p812202b5d3">
+   <rect x="0" y="0" width="921.6" height="482.4"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,5 +1,7 @@
 # Graph Learning Lab
 
+**20 November research:** [Directional removal and normalization sensitivity](experiments/2026-11-20/README.md) adds a predeclared frozen-model comparison on actual citation arcs, matched-count random controls, independent checks and three original figures. Read the [illustrated article](experiments/2026-11-20/article.md) and complete mixed outcomes. No provider models were refitted.
+
 A reproducible CPU comparison of a feature-only MLP and a two-layer graph convolutional network, with an inference-only missing-edge stress test and a local aggregate-result explorer. It uses actual citation edges and the official time masks, restricted to a declared label-independent 30,000-node subgraph.
 
 ## Executed 28 October 2026 experiment

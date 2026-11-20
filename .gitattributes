@@ -1,0 +1,9 @@
+/experiments/2026-11-20/*.md text eol=lf
+/experiments/2026-11-20/*.json text eol=lf
+/experiments/2026-11-20/*.csv text eol=lf
+/experiments/2026-11-20/*.txt text eol=lf
+/experiments/2026-11-20/*.svg text eol=lf
+/experiments/2026-11-20/*.png binary
+/directional_stress.py text eol=lf
+/render_directional_figures.py text eol=lf
+/tests/test_directional_stress.py text eol=lf

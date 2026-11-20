@@ -1,0 +1,18 @@
+{
+  "heldout_labels_changed": 13121,
+  "logits_unchanged_exact": true,
+  "source_labels_unchanged": true,
+  "original_test_score": {
+    "n": 12869,
+    "correct": 9399,
+    "accuracy": 0.730359779314632,
+    "macro_f1_40": 0.3022302731616146
+  },
+  "shuffled_test_score": {
+    "n": 12869,
+    "correct": 5037,
+    "accuracy": 0.3914057036288756,
+    "macro_f1_40": 0.0255804370447264
+  },
+  "purpose": "Leakage/API check only; shuffled-target scores are not an evaluated model condition"
+}

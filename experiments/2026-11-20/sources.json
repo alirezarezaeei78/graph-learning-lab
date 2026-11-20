@@ -1,0 +1,29 @@
+{
+  "verified_at": "2026-11-20T15:10:44.627330+03:30",
+  "sources": [
+    {
+      "url": "https://ogb.stanford.edu/docs/nodeprop/#ogbn-arxiv",
+      "dataset": "ogbn-arxiv version1, local archive SHA25649f85c801589ecdcc52cfaca99693aaea7b8af16a9ac3f41dd85a5f3193fe276",
+      "licence": "ODC-BY as stated by official provider",
+      "attribution": [
+        "Open Graph Benchmark",
+        "Wang et al.(2020), Microsoft Academic Graph",
+        "Mikolov et al.(2013), supplied skip-gram features"
+      ],
+      "uses": "Actual citation graph/official time masks/supplied128features; local-only provider artifacts; public aggregate results and hashes"
+    },
+    {
+      "url": "https://arxiv.org/abs/1609.02907v4",
+      "authors": "Thomas N.Kipf and Max Welling",
+      "version": "v4,22February2017",
+      "review_status": "Published as conference paper at ICLR2017",
+      "uses": "Established undirected GCN reference; our asymmetric frozen-operator intervention is a local modification, not a directed-GCN reproduction or paper-reported result"
+    },
+    {
+      "url": "https://github.com/alirezarezaeei78/graph-learning-lab/tree/f9fa400c83446301487f6ba33ed836b4e453f456",
+      "uses": "Recoverable28October source/protocol/aggregate baseline. All six private local checkpoints replayed; no new provider fit."
+    }
+  ],
+  "code_and_original_figures": "MIT; existing LICENSE and human/third-party credits preserved",
+  "recent_paper_claim": false
+}

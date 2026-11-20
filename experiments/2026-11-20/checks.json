@@ -1,0 +1,21 @@
+{
+  "tests_passed": 21,
+  "new_tests_passed": 8,
+  "test_skips": 0,
+  "full_precision_csv_json_metric_roundtrip": true,
+  "protected_source_artifacts_unchanged": true,
+  "provider_new_fits": 0,
+  "operator_graphs": 14,
+  "gcn_prediction_arrays": 42,
+  "metric_rows": 672,
+  "identical_selected_ids_edges_years_masks_and_train_preprocessing": true,
+  "six_checkpoint_replays": true,
+  "clean_operator_and_prediction_equality": true,
+  "independent_receiver_count_and_confusion_metrics": true,
+  "all_nodes_and_self_loops_retained": true,
+  "all_random_controls_exact_arc_count": true,
+  "private_predictions_published": false,
+  "complete_all_conditions_retained": true,
+  "heldout_label_permutation_logits_invariant": true,
+  "independent_fsum_summary_aggregation": true
+}
