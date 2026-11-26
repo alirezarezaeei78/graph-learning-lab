@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-26",
+  "editorial_pillar": "research_analysis",
+  "question": "Targeted node isolation and collateral effects on a frozen GCN/MLP comparison",
+  "data": "Same licensed repeatedly exposed28October30k-node ogbn-arxiv task",
+  "method": "Frozen GCN versus separately trained feature-only MLP, original temporal masks and train-only preprocessing",
+  "intervention": "Six graph conditions: clean,600 lowest/highest original-degree nodes,three600-node seeded random sets; remove incident non-self arcs and retain self-loops; recomputed versus frozen normalization",
+  "new_contribution": "Targeted/collateral isolation, matched clean subgroup scores, original-degree strata, all supports, independent metric/CSV audit and original figures",
+  "different_from_2026_11_20": "Prior analysis removed directional or random arcs globally. This executes label-independent node selection and audits collateral isolates and matched-node prediction changes. It does not relabel the prior global self-loop result.",
+  "outcome": "High-degree selection created913 collateral isolates;419test nodes had GCN mean accuracy52.98% clean to44.71% after cut versus unchanged MLP52.03%. OverallGCN accuracy72.90% to72.22%, macro-F130.11% to31.29%. Normalization sensitivity changes global accuracy direction.",
+  "scientific_novelty_claim": false,
+  "independent_validation_claim": false,
+  "new_model_fits": 0,
+  "benchmark_exposure": "Original28October task and20November intervention results are known. Current outcomes are exploratory,not new independent validation."
+}

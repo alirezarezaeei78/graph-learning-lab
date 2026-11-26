@@ -1,0 +1,37 @@
+{
+  "checked_at": "2026-11-26T17:04:59.393704+03:30",
+  "scope": "Established-method local experiment; no recent-paper or paper-result replication claim",
+  "sources": [
+    {
+      "title": "Semi-Supervised Classification with Graph Convolutional Networks",
+      "authors": "Thomas N. Kipf and Max Welling",
+      "url": "https://arxiv.org/abs/1609.02907v4",
+      "method_text": "https://ar5iv.labs.arxiv.org/html/1609.02907",
+      "version": "v4,22February2017",
+      "review_status": "ICLR2017 conference paper",
+      "used_for": "Equation2/renormalization and two-layer propagation; no paper-reported metric is represented as our result",
+      "credit_preserved": true,
+      "access_sha256": "751e953cb788b647a5ddea4e254061bf6d10ac868c2712f58745909c8c016d6e",
+      "access_bytes": 206613
+    },
+    {
+      "title": "Open Graph Benchmark: ogbn-arxiv provider documentation",
+      "url": "https://ogb.stanford.edu/docs/nodeprop/#ogbn-arxiv",
+      "licence": "ODC-BY",
+      "dataset": "ogbn-arxiv; provider archive hash identifies the exact locally reused version",
+      "archive_sha256": "49f85c801589ecdcc52cfaca99693aaea7b8af16a9ac3f41dd85a5f3193fe276",
+      "used_for": "Actual citation graph,128dim features,40classes, temporal masks, licence",
+      "data_credit": [
+        "Open Graph Benchmark",
+        "Wang et al.(2020),Microsoft Academic Graph",
+        "Mikolov et al.(2013),Distributed Representations of Words and Phrases and their Compositionality"
+      ],
+      "access_sha256": "00c8d645665e0d2dc1c643872b46f9f34c9fd9c469736fdf3e54b34c881c1b2f",
+      "access_bytes": 38449
+    }
+  ],
+  "implementation_licence": "MIT, existing owner repository LICENSE retained",
+  "data_distribution": "No provider nodes/edges/features/labels/IDs/checkpoints/predictions redistributed; users fetch official data and reproduce checkpoints",
+  "artwork": "Original Matplotlib PNG/SVG from actual aggregate results; any toy graph marked schematic/authored, not sampled provider records",
+  "novelty": "New local intervention and failure audit; no algorithmic novelty, SOTA or independent validation claim"
+}

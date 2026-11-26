@@ -1,0 +1,130 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 7981,
+      "sha256": "b3cac31bce7a1e78bd1d3502a79b277c1331ad49de3ae5e8732ce3d0dbb40e53"
+    },
+    {
+      "path": "audit_isolation.py",
+      "bytes": 6088,
+      "sha256": "5e796bf22b725f60d3c9f12c4d4b94e5dd56df34745bd9d8a18f45d2e8a75169"
+    },
+    {
+      "path": "experiments/2026-11-26/PROTOCOL.md",
+      "bytes": 5197,
+      "sha256": "fcd801f195883e611d2099b71ffe33acab02772299a33998f1f6c14d2590b931"
+    },
+    {
+      "path": "experiments/2026-11-26/README.md",
+      "bytes": 7219,
+      "sha256": "3e83cc2722e61ca68d8641b05bc853b9a423ea5422a573e374c5dc1b596cc7c6"
+    },
+    {
+      "path": "experiments/2026-11-26/aggregate-metrics.csv",
+      "bytes": 474620,
+      "sha256": "02b8590e612be3d69ef2f8c84b4d4d059103984a83628651ebb7dce991defd70"
+    },
+    {
+      "path": "experiments/2026-11-26/checks.json",
+      "bytes": 470,
+      "sha256": "8dd4e5360e53220f29cf118c122f223fe167da8b38f8c0cc78c96f47f471b5d4"
+    },
+    {
+      "path": "experiments/2026-11-26/execution-stdout.txt",
+      "bytes": 5407,
+      "sha256": "40c59e9a603debf99c2b15c553d9639f8c64c1d6434192ede0487b8b277c7c98"
+    },
+    {
+      "path": "experiments/2026-11-26/independent-audit-stdout.txt",
+      "bytes": 447,
+      "sha256": "b64e4d694efe03588714beb29fc887777a2f08d897ffc6bf55b9ad3ecc6be579"
+    },
+    {
+      "path": "experiments/2026-11-26/media/isolation-degree-effects-alt.txt",
+      "bytes": 701,
+      "sha256": "dd29644861a903a844d03b108c5bb97049513b8056cb6f9f8e05c0732ba0692c"
+    },
+    {
+      "path": "experiments/2026-11-26/media/isolation-degree-effects.png",
+      "bytes": 169554,
+      "sha256": "13e599db3f17ebcc77d4015136943d852106e847f94b8f6eb037eb485227aaaa"
+    },
+    {
+      "path": "experiments/2026-11-26/media/isolation-degree-effects.svg",
+      "bytes": 24948,
+      "sha256": "1c32a0d87e729979ac34bb914a757dccb24103b7cf233853b695b7bf699a38a3"
+    },
+    {
+      "path": "experiments/2026-11-26/media/isolation-overview-alt.txt",
+      "bytes": 904,
+      "sha256": "c5f3a6c1dcd468c0c96e7589cc6990994214ecf1e34c582a48b9f68afbc0e279"
+    },
+    {
+      "path": "experiments/2026-11-26/media/isolation-overview.png",
+      "bytes": 210700,
+      "sha256": "27a1e297a2560bc1c2556f5df3bc104793a3975b2547c54425619b0197ea9c1a"
+    },
+    {
+      "path": "experiments/2026-11-26/media/isolation-overview.svg",
+      "bytes": 17707,
+      "sha256": "93054d50841bb26e20678e5796dc67e8acd77e4d5696ebada9ae2aa8489e666c"
+    },
+    {
+      "path": "experiments/2026-11-26/media/media.json",
+      "bytes": 2636,
+      "sha256": "bfe07d6a19d48387dce83f2364963bd5a13a037e16a07fabed35f85f0e3dc45f"
+    },
+    {
+      "path": "experiments/2026-11-26/media/plot-data.json",
+      "bytes": 2201,
+      "sha256": "1f61015dc3492a2379fbee351e81a227fa898f45983c82187be9e6938d80fb32"
+    },
+    {
+      "path": "experiments/2026-11-26/novelty.json",
+      "bytes": 1585,
+      "sha256": "f959b7e953cd9cce276f5da9b1e38a60181029b96ef81abaef59e08c802a01a9"
+    },
+    {
+      "path": "experiments/2026-11-26/protocol-frozen.json",
+      "bytes": 495,
+      "sha256": "97dda2e14e12093910b60a24596df3a2f4ad98c171bd577cb44d162c6849b49c"
+    },
+    {
+      "path": "experiments/2026-11-26/results.json",
+      "bytes": 2138487,
+      "sha256": "d08722898875581d3b1a2250c7b662b3b15bd06e06f7528c277ab9379892b92e"
+    },
+    {
+      "path": "experiments/2026-11-26/sources.json",
+      "bytes": 2162,
+      "sha256": "5461538ee30e6031b74c34783b1795c06744fbb4e45fbbcb1c9364fe138936fe"
+    },
+    {
+      "path": "experiments/2026-11-26/summary.json",
+      "bytes": 48950,
+      "sha256": "3db51cd243d809bcedb0b010293a2b542b9e50f2b26d525debfbd67e482459df"
+    },
+    {
+      "path": "experiments/2026-11-26/tests-stdout.txt",
+      "bytes": 5691,
+      "sha256": "c22bf4c00dc7c5ec37f8caa64e971eebc5547e80e385a3bce1d30af1c678b46e"
+    },
+    {
+      "path": "isolation_stress.py",
+      "bytes": 14077,
+      "sha256": "85e85ec3d35af9d12b2ec41d495832869f1df359f865e30fb44e7a7823c11ca2"
+    },
+    {
+      "path": "render_isolation.py",
+      "bytes": 8549,
+      "sha256": "fb1145e7139560401412509c21d1bc615ab9ebc3667f436030edb1ac234d2494"
+    },
+    {
+      "path": "tests/test_isolation.py",
+      "bytes": 4984,
+      "sha256": "069bd55092e3683c5057f663b1c4ce5e200bb4a8ba3b083deaccbd402cc26507"
+    }
+  ],
+  "scope": "Original source,aggregate results,protocols,checks and static assets only; no provider records/private outputs."
+}

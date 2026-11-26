@@ -1,0 +1,33 @@
+{
+  "original_artwork": true,
+  "local_inspected": true,
+  "native_preview_verified": false,
+  "assets": [
+    {
+      "order": 1,
+      "file": "media/isolation-overview.png",
+      "sha256": "27a1e297a2560bc1c2556f5df3bc104793a3975b2547c54425619b0197ea9c1a",
+      "mime_type": "image/png",
+      "width": 1080,
+      "height": 1480,
+      "editable_source": "media/isolation-overview.svg",
+      "alt_text": "Original measured graphic for a frozen GCN/MLP isolation audit on a known 30,000-node ogbn-arxiv subgraph. Remove incident edges for 600 low-degree, high-degree, or random nodes; keep all nodes, time masks and self-loops and recompute degrees. Across 12,869 test nodes,mean GCN accuracy is 72.90% clean, 72.73% low-degree, 72.22% high-degree and 72.24% pooled random; unchanged MLP 63.23%. Means/min-max use 3 weight seeds; random pools 3 sets times 3 weights, not confidence intervals. High-degree cutting creates 913 additional isolates, 419 in test. On those same 419, GCN accuracy 52.98% before to 44.71% after; MLP 52.03% unchanged. Whole-test macro-F1 rises 30.11% to 31.29% despite the accuracy loss. Equal selected counts have unequal edge budgets. Selected high-degree set has only 22 test nodes. Exploratory transductive repeatedly exposed capped task, not full OGB or independent validation.",
+      "alt_character_count": 902,
+      "local_full_size_and_390px_inspected": true,
+      "native_preview_verified": false
+    },
+    {
+      "order": 2,
+      "file": "media/isolation-degree-effects.png",
+      "sha256": "13e599db3f17ebcc77d4015136943d852106e847f94b8f6eb037eb485227aaaa",
+      "mime_type": "image/png",
+      "width": 1080,
+      "height": 1360,
+      "editable_source": "media/isolation-degree-effects.svg",
+      "alt_text": "Two measured heatmaps: GCN accuracy change in percentage points versus clean on fixed original-degree test bins 0-2 (n514), 3-10 (n3885), 11+ (n8470). Primary, recomputed degrees:low-degree cut [-3.44,-0.08,-0.01]; high-degree [-3.50,+0.09,-0.87]; random101 [-0.32,-0.39,-0.61],202[-0.13,-0.61,-0.72],303[0,-1.01,-0.72]. Frozen-clean-degree sensitivity: low [-3.11,-0.09,-0.01]; high [-1.95,+1.89,+0.50]; random101 [-0.65,-0.25,-0.31],202[-0.32,-0.43,-0.36],303[0,-0.83,-0.38]. Red means lower accuracy,blue higher,shared symmetric color scale. Means across 3 fixed weight seeds. Each cut selects 600 nodes but removes unequal numbers of edges. Known exposed capped task, not independent validation.",
+      "alt_character_count": 699,
+      "local_full_size_and_390px_inspected": true,
+      "native_preview_verified": false
+    }
+  ]
+}

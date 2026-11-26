@@ -1,3 +1,5 @@
+**26 November:** [Targeted node isolation and collateral subgroup effects](experiments/2026-11-26/README.md) adds a frozen GCN/MLP failure audit, matched-clean cohorts, independent prediction/CSV verification and original static plots. Exploratory known capped task; no new fit or independent holdout.
+
 # Graph Learning Lab
 
 **20 November research:** [Directional removal and normalization sensitivity](experiments/2026-11-20/README.md) adds a predeclared frozen-model comparison on actual citation arcs, matched-count random controls, independent checks and three original figures. Read the [illustrated article](experiments/2026-11-20/article.md) and complete mixed outcomes. No provider models were refitted.

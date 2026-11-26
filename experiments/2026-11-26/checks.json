@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "raw_results_sha256": "ec31945524723c08032f12b98bd265d8b62905c153b21638b8599970bf7d0776",
+  "metric_rows_verified": 2880,
+  "supports_verified": 240,
+  "private_prediction_files_verified": 39,
+  "independent_integer_confusion_and_transitions": true,
+  "matched_clean_subgroup_scores_added": true,
+  "all_mlp_predictions_unchanged": true,
+  "json_csv_round_trip_exact": true,
+  "provider_records_exported": false,
+  "zero_support_strata": 492
+}

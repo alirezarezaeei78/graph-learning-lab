@@ -1,0 +1,20 @@
+{
+  "frozen_at": "2026-11-26T17:01:48.181597+03:30",
+  "sha256": "fcd801f195883e611d2099b71ffe33acab02772299a33998f1f6c14d2590b931",
+  "status": "frozen_before_intervention_execution",
+  "new_fits": 0,
+  "node_selection_count": 600,
+  "model_seeds": [
+    13,
+    29,
+    47
+  ],
+  "mask_seeds": [
+    101,
+    202,
+    303
+  ],
+  "primary_normalization": "recomputed_receiver_degree",
+  "secondary_normalization": "frozen_clean_degree",
+  "inference_budget_seconds": 1200
+}
