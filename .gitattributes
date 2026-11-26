@@ -7,3 +7,15 @@
 /directional_stress.py text eol=lf
 /render_directional_figures.py text eol=lf
 /tests/test_directional_stress.py text eol=lf
+/experiments/2026-11-26/*.md text eol=lf
+/experiments/2026-11-26/*.json text eol=lf
+/experiments/2026-11-26/*.csv text eol=lf
+/experiments/2026-11-26/*.txt text eol=lf
+/experiments/2026-11-26/media/*.json text eol=lf
+/experiments/2026-11-26/media/*.txt text eol=lf
+/experiments/2026-11-26/media/*.svg text eol=lf
+/experiments/2026-11-26/media/*.png binary
+/isolation_stress.py text eol=lf
+/audit_isolation.py text eol=lf
+/render_isolation.py text eol=lf
+/tests/test_isolation.py text eol=lf
